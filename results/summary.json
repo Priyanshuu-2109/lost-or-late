@@ -1,0 +1,461 @@
+{
+  "checks": {
+    "e1": {
+      "passed": true,
+      "detail": "Accuracy gap, Devanagari minus romanized: 16.3 points (95% interval 10.0 to 22.7).",
+      "warning": null
+    },
+    "e2": {
+      "passed": true,
+      "detail": "Largest margin change from self-copy: 0 (limit 0.001) at layers [4, 8, 16].",
+      "warning": null
+    },
+    "pilot": {
+      "passed": true,
+      "detail": "Projected interval for the late effect with 700 questions: ±0.168.",
+      "warning": "The late result is underpowered."
+    },
+    "e3": {
+      "passed": true,
+      "detail": "Donors A and B and the harmless check at layers [0, 4, 8, 12, 16, 20, 24, 28, 32].",
+      "warning": null
+    },
+    "e4": {
+      "passed": true,
+      "detail": "Donor C and depth controls for (source, target) pairs [(8, 2), (8, 6), (13, 2), (13, 6), (16, 2), (16, 6)].",
+      "warning": null
+    },
+    "e5": {
+      "passed": true,
+      "detail": "All 700 test questions have all 11 scores.",
+      "warning": null
+    },
+    "e6": {
+      "passed": true,
+      "detail": "200 tuning and 200 test questions.",
+      "warning": null
+    }
+  },
+  "run_info": {
+    "revision": {
+      "handle": "google/gemma-3/transformers/gemma-3-4b-it/1",
+      "sha256": {
+        "config.json": "9059f680f4dbd1957f35cb44b9fdd6948f4792db7a7a35ee353ea42e68adf7ff",
+        "model.safetensors.index.json": "77f4b67de084c31c7bcd373b039908108eee6c6181607e6d53da730e5f0bc659",
+        "tokenizer.json": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c"
+      },
+      "weight_bytes": {
+        "model-00001-of-00002.safetensors": 4961251752,
+        "model-00002-of-00002.safetensors": 3639026128
+      }
+    },
+    "n_layers": 34,
+    "scan_layers": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "code_hashes": [
+      "b0fcc625c3e7d06d4c8a8b6fb7de4b65873dd28841cad1233ff94fbfa9d50e53"
+    ],
+    "libraries": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "numpy": "2.1.3",
+      "indic-transliteration": "2.7.6",
+      "wordfreq": "3.1.1"
+    }
+  },
+  "precision": {
+    "precision": "float32",
+    "seconds_per_run": 0.4719403386116028,
+    "projected_hours": 4.9670264032887825,
+    "questions": 20
+  },
+  "frozen": {
+    "layer": 16,
+    "layer_is_harmless": true,
+    "harmless_layers": [
+      0,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "source": 13,
+    "target": 2,
+    "deadline": 16,
+    "tuning_recovery_B": {
+      "0": 0.05325370755653746,
+      "4": 0.04175556203104247,
+      "8": 0.21049210258626064,
+      "12": 0.32289074996898015,
+      "16": 0.2853828791739682,
+      "20": 0.1204717850997869,
+      "24": 0.09268438252709037,
+      "28": 0.07325971146113307,
+      "32": 0.019617381183974807
+    },
+    "tuning_late_effect": {
+      "8_2": 0.21196788288366952,
+      "8_6": -0.12933017852333845,
+      "13_2": 0.4082101910041747,
+      "13_6": -0.20154035146712151,
+      "16_2": 0.23396929595121116,
+      "16_6": -0.2060343638319585
+    },
+    "tuning_sha256": "bbbe76e03baa78f0a350717243e0e8dc5281a536b9ff67dc04e8c9af15bee673",
+    "config": {
+      "seed": 2027,
+      "n_questions": 1000,
+      "n_tuning": 300,
+      "dataset": "CohereLabs/Global-MMLU",
+      "dataset_revision": "0e619dbeb34206cd48705a1a0ea7fb21cae09993",
+      "dakshina_url": "https://storage.googleapis.com/gresearch/dakshina/dakshina_dataset_v1.0.tar",
+      "dakshina_hint_offset": 322257920,
+      "model_handle": "google/gemma-3/transformers/gemma-3-4b-it/1",
+      "budget_hours": 11.0,
+      "precision_questions": 20,
+      "precision_min_agree": 19,
+      "self_copy_tolerance": 0.001,
+      "scan_step": 4,
+      "e2_scan_positions": [
+        1,
+        2,
+        4
+      ],
+      "n_small": 50,
+      "target_depths": [
+        0.1,
+        0.2
+      ],
+      "source_depths": [
+        0.25,
+        0.4,
+        0.5
+      ],
+      "pilot_target_depth": 0.1,
+      "harmless_max_drop": 0.1,
+      "b_min_recovery": 0.25,
+      "late_min_effect": 0.1,
+      "negligible_upper": 0.1,
+      "small_gap_points": 10,
+      "underpowered_half_width": 0.1,
+      "unstable_share": 0.01,
+      "n_resamples": 10000,
+      "e6_questions": 200,
+      "e6_min_questions": 50,
+      "e6_words": 10,
+      "e6_pool": 500
+    },
+    "revision": {
+      "handle": "google/gemma-3/transformers/gemma-3-4b-it/1",
+      "sha256": {
+        "config.json": "9059f680f4dbd1957f35cb44b9fdd6948f4792db7a7a35ee353ea42e68adf7ff",
+        "model.safetensors.index.json": "77f4b67de084c31c7bcd373b039908108eee6c6181607e6d53da730e5f0bc659",
+        "tokenizer.json": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c"
+      },
+      "weight_bytes": {
+        "model-00001-of-00002.safetensors": 4961251752,
+        "model-00002-of-00002.safetensors": 3639026128
+      }
+    },
+    "precision": "float32",
+    "code_hash": "b0fcc625c3e7d06d4c8a8b6fb7de4b65873dd28841cad1233ff94fbfa9d50e53",
+    "spelling_picks_sha256": "0ae104075077ff9eb786760a5442b0f9dbcd2b80813826b664bb9ce4816d304e",
+    "time": "2026-12-30T19:19:49.560268+00:00"
+  },
+  "spelling_check": "The spellings have not been checked by hand.",
+  "spelling_shares": {
+    "tuning": {
+      "words": 22090,
+      "shares": {
+        "lexicon": 0.9181530104119511,
+        "table": 0.007378904481665912,
+        "rule": 0.07446808510638298
+      }
+    },
+    "test": {
+      "words": 58232,
+      "shares": {
+        "lexicon": 0.9203187250996016,
+        "table": 0.007092320373677703,
+        "rule": 0.0725889545267207
+      }
+    }
+  },
+  "e1": {
+    "n": 300,
+    "accuracy": {
+      "english": 0.5366666666666666,
+      "devanagari": 0.47333333333333333,
+      "romanized": 0.31
+    },
+    "mean_margin": {
+      "english": 2.3698482131958007,
+      "devanagari": -0.06857285817464193,
+      "romanized": -3.98950096766154
+    },
+    "accuracy_gap": {
+      "value": 0.16333333333333333,
+      "low": 0.1,
+      "high": 0.22666666666666666
+    }
+  },
+  "e3": {
+    "n": 300,
+    "gap": {
+      "value": 3.9209281094868977,
+      "low": 2.543126522858938,
+      "high": 5.2949788126945485
+    },
+    "unstable": false,
+    "effects": {
+      "A_0": {
+        "value": 0.23602182487245643,
+        "low": -0.0725136852983731,
+        "high": 0.4905571742037773
+      },
+      "A_4": {
+        "value": 0.8182140563301018,
+        "low": 0.595073411102023,
+        "high": 1.0614114594636679
+      },
+      "A_8": {
+        "value": 0.8590432425364309,
+        "low": 0.6448612449149025,
+        "high": 1.125216812575187
+      },
+      "A_12": {
+        "value": 0.6377485919133353,
+        "low": 0.4405448132323769,
+        "high": 0.8742991944176066
+      },
+      "A_16": {
+        "value": 0.16254783070853138,
+        "low": 0.07113216312273024,
+        "high": 0.28220814741875394
+      },
+      "A_20": {
+        "value": -0.005741214919556146,
+        "low": -0.019866387778399705,
+        "high": 0.006670433622807798
+      },
+      "A_24": {
+        "value": 0.0038437760434457957,
+        "low": -0.0027896712527903825,
+        "high": 0.010937687444798245
+      },
+      "A_28": {
+        "value": 0.00010003588939344917,
+        "low": -0.005637391119939941,
+        "high": 0.0053724138544604975
+      },
+      "A_32": {
+        "value": -0.012094156283358989,
+        "low": -0.018178719735493912,
+        "high": -0.008446479687940002
+      },
+      "B_0": {
+        "value": 0.05325370755653746,
+        "low": -0.3010066212863944,
+        "high": 0.3083395254008768
+      },
+      "B_4": {
+        "value": 0.04175556203104247,
+        "low": -0.30435610127102847,
+        "high": 0.3092774804240993
+      },
+      "B_8": {
+        "value": 0.21049210258626064,
+        "low": -0.055385695546967845,
+        "high": 0.45747094381529974
+      },
+      "B_12": {
+        "value": 0.32289074996898015,
+        "low": 0.16019771973206567,
+        "high": 0.5224537813712289
+      },
+      "B_16": {
+        "value": 0.2853828791739682,
+        "low": 0.18600850389480475,
+        "high": 0.44014070234544156
+      },
+      "B_20": {
+        "value": 0.1204717850997869,
+        "low": 0.0749588178264377,
+        "high": 0.1837487025162682
+      },
+      "B_24": {
+        "value": 0.09268438252709037,
+        "low": 0.060114314022910606,
+        "high": 0.1418706988782087
+      },
+      "B_28": {
+        "value": 0.07325971146113307,
+        "low": 0.04650608785674666,
+        "high": 0.11290977413874155
+      },
+      "B_32": {
+        "value": 0.019617381183974807,
+        "low": 0.011224077787469984,
+        "high": 0.03221736220902709
+      }
+    },
+    "scan": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "harmless_layers": [
+      0,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "deadline": 16
+  },
+  "e5_progress": [
+    700,
+    700
+  ],
+  "e5": {
+    "n": 700,
+    "gap": {
+      "value": 2.902276164463588,
+      "low": 1.9261297577449263,
+      "high": 3.853591227395194
+    },
+    "unstable": false,
+    "effects": {
+      "A": {
+        "value": 0.13487101089010278,
+        "low": 0.060112386914827114,
+        "high": 0.22305597182548262
+      },
+      "B": {
+        "value": 0.3004233468855675,
+        "low": 0.20290281899452572,
+        "high": 0.45698728253676785
+      },
+      "B wrong word": {
+        "value": 0.32555506628445113,
+        "low": 0.22318905032773725,
+        "high": 0.4912729084469518
+      },
+      "C": {
+        "value": 0.11296195472130215,
+        "low": -0.19131600791258124,
+        "high": 0.3728249387576365
+      },
+      "C equal depth": {
+        "value": -0.35246772199886484,
+        "low": -0.8025044322963806,
+        "high": -0.07394250868279971
+      },
+      "C wrong word": {
+        "value": 0.003335109012280536,
+        "low": -0.36091061920454115,
+        "high": 0.27750037311530523
+      },
+      "B minus wrong word": {
+        "value": -0.02513171939888363,
+        "low": -0.04722902470286355,
+        "high": -0.00780997698369954
+      },
+      "Late effect": {
+        "value": 0.9058034158638429,
+        "low": 0.5797705289245167,
+        "high": 1.3957032162010488
+      }
+    },
+    "conclusion": "Inconclusive",
+    "mean_margin": {
+      "english": 2.8222458594185964,
+      "devanagari": -0.9119803156171526,
+      "romanized": -3.814256480080741,
+      "A_16": -3.4228235598972865,
+      "B_16": -2.942344961166382,
+      "Bwrong_16": -2.8694057709830147,
+      "C_13_2": -3.4864096914018905,
+      "C_2_2": -4.837215148380825,
+      "Cwrong_13_2": -3.8045770726885113,
+      "D_13_2": -3.6160046434402466,
+      "D_2_2": -2.33791843686785
+    },
+    "accuracy": {
+      "english": 0.5657142857142857,
+      "devanagari": 0.46,
+      "romanized": 0.34285714285714286,
+      "A_16": 0.36714285714285716,
+      "B_16": 0.35285714285714287,
+      "Bwrong_16": 0.3514285714285714,
+      "C_13_2": 0.2742857142857143,
+      "C_2_2": 0.27,
+      "Cwrong_13_2": 0.26142857142857145,
+      "D_13_2": 0.25857142857142856,
+      "D_2_2": 0.40714285714285714
+    },
+    "accuracy_gap": {
+      "value": 0.11714285714285715,
+      "low": 0.0757142857142857,
+      "high": 0.15857142857142859
+    }
+  },
+  "e6": {
+    "tuning_questions": 200,
+    "tuning_words": 1984,
+    "never_arrived_share": 0.05040322580645161,
+    "coefficients": {
+      "constant": {
+        "value": -0.11309027514171882,
+        "low": -0.39001385001172156,
+        "high": 0.07860615500817983
+      },
+      "tokens": {
+        "value": 0.0525352405904188,
+        "low": -0.0077757980519287066,
+        "high": 0.153936979554145
+      },
+      "log_frequency": {
+        "value": 0.010245983251917397,
+        "low": -0.009570427522479347,
+        "high": 0.03914314917517075
+      },
+      "arrival": {
+        "value": -0.0018750576141360934,
+        "low": -0.004590973357948429,
+        "high": 0.0008060042212151914
+      },
+      "never_arrived": {
+        "value": -0.011604251679317563,
+        "low": -0.15287302712453046,
+        "high": 0.1303835304496653
+      }
+    },
+    "test_error_drop": {
+      "value": -0.0001742934715128738,
+      "low": -0.0003927484539591666,
+      "high": 3.450780962405076e-05
+    },
+    "test_questions": 200,
+    "test_words": 1989,
+    "test_error_without_arrival": 0.08895306062458298,
+    "test_error_with_arrival": 0.08912735409609586
+  }
+}

@@ -1,0 +1,18 @@
+torch>=2.4
+transformers>=4.50
+accelerate>=1.0
+safetensors
+huggingface_hub
+numpy
+pandas
+pyarrow
+requests
+matplotlib
+indic-transliteration
+wordfreq
+pytest
+# Only needed on the author's computer
+nbformat
+nbclient
+ipykernel
+kaggle

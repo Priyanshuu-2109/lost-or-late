@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+cache/
+smoke/
+kaggle/build/
+kaggle/output/
+*.zip
+# Credentials: never commit these
+kaggle.json
+.kaggle/
+access_token
+credentials.json
+.env
+*.token

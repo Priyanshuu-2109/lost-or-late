@@ -1,0 +1,37 @@
+{
+  "e1": {
+    "passed": true,
+    "detail": "Accuracy gap, Devanagari minus romanized: 16.3 points (95% interval 10.0 to 22.7).",
+    "warning": null
+  },
+  "e2": {
+    "passed": true,
+    "detail": "Largest margin change from self-copy: 0 (limit 0.001) at layers [4, 8, 16].",
+    "warning": null
+  },
+  "pilot": {
+    "passed": true,
+    "detail": "Projected interval for the late effect with 700 questions: ±0.168.",
+    "warning": "The late result is underpowered."
+  },
+  "e3": {
+    "passed": true,
+    "detail": "Donors A and B and the harmless check at layers [0, 4, 8, 12, 16, 20, 24, 28, 32].",
+    "warning": null
+  },
+  "e4": {
+    "passed": true,
+    "detail": "Donor C and depth controls for (source, target) pairs [(8, 2), (8, 6), (13, 2), (13, 6), (16, 2), (16, 6)].",
+    "warning": null
+  },
+  "e5": {
+    "passed": true,
+    "detail": "All 700 test questions have all 11 scores.",
+    "warning": null
+  },
+  "e6": {
+    "passed": true,
+    "detail": "200 tuning and 200 test questions.",
+    "warning": null
+  }
+}

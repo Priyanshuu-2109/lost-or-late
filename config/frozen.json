@@ -1,0 +1,94 @@
+{
+  "layer": 16,
+  "layer_is_harmless": true,
+  "harmless_layers": [
+    0,
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "source": 13,
+  "target": 2,
+  "deadline": 16,
+  "tuning_recovery_B": {
+    "0": 0.05325370755653746,
+    "4": 0.04175556203104247,
+    "8": 0.21049210258626064,
+    "12": 0.32289074996898015,
+    "16": 0.2853828791739682,
+    "20": 0.1204717850997869,
+    "24": 0.09268438252709037,
+    "28": 0.07325971146113307,
+    "32": 0.019617381183974807
+  },
+  "tuning_late_effect": {
+    "8_2": 0.21196788288366952,
+    "8_6": -0.12933017852333845,
+    "13_2": 0.4082101910041747,
+    "13_6": -0.20154035146712151,
+    "16_2": 0.23396929595121116,
+    "16_6": -0.2060343638319585
+  },
+  "tuning_sha256": "bbbe76e03baa78f0a350717243e0e8dc5281a536b9ff67dc04e8c9af15bee673",
+  "config": {
+    "seed": 2027,
+    "n_questions": 1000,
+    "n_tuning": 300,
+    "dataset": "CohereLabs/Global-MMLU",
+    "dataset_revision": "0e619dbeb34206cd48705a1a0ea7fb21cae09993",
+    "dakshina_url": "https://storage.googleapis.com/gresearch/dakshina/dakshina_dataset_v1.0.tar",
+    "dakshina_hint_offset": 322257920,
+    "model_handle": "google/gemma-3/transformers/gemma-3-4b-it/1",
+    "budget_hours": 11.0,
+    "precision_questions": 20,
+    "precision_min_agree": 19,
+    "self_copy_tolerance": 0.001,
+    "scan_step": 4,
+    "e2_scan_positions": [
+      1,
+      2,
+      4
+    ],
+    "n_small": 50,
+    "target_depths": [
+      0.1,
+      0.2
+    ],
+    "source_depths": [
+      0.25,
+      0.4,
+      0.5
+    ],
+    "pilot_target_depth": 0.1,
+    "harmless_max_drop": 0.1,
+    "b_min_recovery": 0.25,
+    "late_min_effect": 0.1,
+    "negligible_upper": 0.1,
+    "small_gap_points": 10,
+    "underpowered_half_width": 0.1,
+    "unstable_share": 0.01,
+    "n_resamples": 10000,
+    "e6_questions": 200,
+    "e6_min_questions": 50,
+    "e6_words": 10,
+    "e6_pool": 500
+  },
+  "revision": {
+    "handle": "google/gemma-3/transformers/gemma-3-4b-it/1",
+    "sha256": {
+      "config.json": "9059f680f4dbd1957f35cb44b9fdd6948f4792db7a7a35ee353ea42e68adf7ff",
+      "model.safetensors.index.json": "77f4b67de084c31c7bcd373b039908108eee6c6181607e6d53da730e5f0bc659",
+      "tokenizer.json": "7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c"
+    },
+    "weight_bytes": {
+      "model-00001-of-00002.safetensors": 4961251752,
+      "model-00002-of-00002.safetensors": 3639026128
+    }
+  },
+  "precision": "float32",
+  "code_hash": "b0fcc625c3e7d06d4c8a8b6fb7de4b65873dd28841cad1233ff94fbfa9d50e53",
+  "spelling_picks_sha256": "0ae104075077ff9eb786760a5442b0f9dbcd2b80813826b664bb9ce4816d304e",
+  "time": "2026-12-30T19:19:49.560268+00:00"
+}
